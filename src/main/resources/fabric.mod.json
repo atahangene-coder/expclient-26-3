@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "expclient",
+  "version": "${version}",
+  "name": "ExpClient",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.exp.ExpClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": ">=26.3"
+  }
+}
